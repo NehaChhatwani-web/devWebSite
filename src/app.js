@@ -1,8 +1,8 @@
 const express = require("express");
 
 const app = express();
-const connectDB = require("./src/config/database")
-const User = require("./src/models/user")
+const connectDB = require("./config/database")
+const User = require("./models/user")
 app.use(express.json())
 app.post("/signup", async (req, res) => {
   const user = new User(req.body)
